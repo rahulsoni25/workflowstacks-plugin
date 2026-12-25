@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rahulsoni25/workflowstacks",
+  "title": "WorkflowStacks",
+  "description": "Search free, open-source AI skills, MCP servers and agents, and read each guide before install.",
+  "version": "1.0.0",
+  "websiteUrl": "https://workflowstacks.com",
+  "repository": {
+    "url": "https://github.com/rahulsoni25/workflowstacks-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://workflowstacks.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://workflowstacks.com/api/mcp"
+    }
+  ]
+}

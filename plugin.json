@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "workflowstacks",
+  "version": "1.0.0",
+  "description": "Search a free catalog of open-source AI skills, MCP servers and agent tools, compare matches and read each guide before you install.",
+  "author": {
+    "name": "WorkflowStacks",
+    "url": "https://workflowstacks.com"
+  },
+  "homepage": "https://workflowstacks.com",
+  "repository": "https://github.com/rahulsoni25/workflowstacks-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai-skills",
+    "mcp",
+    "agents",
+    "marketplace",
+    "automation",
+    "n8n"
+  ],
+  "displayName": "WorkflowStacks",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find an open-source tool that transcribes meetings",
+    "Compare the top three MCP servers for Google Sheets",
+    "Find a skill that builds n8n workflows"
+  ]
+}
