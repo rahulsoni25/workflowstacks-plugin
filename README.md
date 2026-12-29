@@ -14,6 +14,13 @@ Describe a job, such as "transcribe meetings" or "track competitor prices", and 
 **Claude Code**
 
 ```
+claude plugin marketplace add rahulsoni25/workflowstacks-plugin
+claude plugin install workflowstacks@workflowstacks
+```
+
+For the connection only, without the skill:
+
+```
 claude mcp add --transport http workflowstacks https://workflowstacks.com/api/mcp
 ```
 
